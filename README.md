@@ -8,9 +8,9 @@ A [make.fun](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-
 
 ## The line
 
-> Restart Required: your unsaved thesis, due at midnight, will be deleted in 60 seconds. There is no 'Remind me later'. There never was.
+> Restart Required: thesis_final_FINAL.docx, due at midnight, dies in the forced reboot. Autosave failed. There is no 'Remind me later'. There never was.
 
-134 characters, measured with Python. The popup speaks in the system's own cold voice: it names the unsaved work (a thesis), the deadline that makes it hurt (due at midnight), the countdown (60 seconds), and then admits the snooze button never existed.
+151 characters, measured with Python. The popup speaks in the system's own cold voice: it names the unsaved work (a thesis, with its painfully real filename), the deadline that makes it hurt (due at midnight), the kill mechanism a real popup uses (a forced reboot, no consent, autosave already failed), and then admits the snooze button never existed.
 
 ## How it works
 
